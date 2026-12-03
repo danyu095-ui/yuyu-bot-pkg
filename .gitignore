@@ -1,2 +1,9 @@
 node_modules/
-*.tgz
+.pnpm-store/
+.DS_Store
+PREIMAGE-*
+SANDBOX-*
+SNAPSHOT-*
+land-310/
+base/
+*.py

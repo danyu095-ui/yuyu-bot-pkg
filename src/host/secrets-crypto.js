@@ -19,7 +19,7 @@ const KDF = { name: 'scrypt', N: 1 << 15, r: 8, p: 1 }
 const KEY_BYTES = 32
 const SALT_BYTES = 16
 const IV_BYTES = 12
-const AAD = Buffer.from('yuyu-bot secrets v2', 'utf8')
+const AAD = Buffer.from('ds-bot secrets v2', 'utf8')
 
 export class SecretsPassphraseError extends Error {
   constructor(message = 'The passphrase did not unlock the secrets file.') {
